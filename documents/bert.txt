@@ -1,0 +1,19 @@
+BERT(Bidirectional Encoder Representations from Transformers)是Google在2018年推出的预训练语言模型。
+
+BERT的主要特点：
+1. 双向训练：同时考虑上下文的左右两侧信息
+2. 掩码语言模型(MLM)：随机掩盖部分token，让模型预测被掩盖的token
+3. 下一句预测(NSP)：判断两个句子是否连续
+
+BERT的预训练过程：
+1. 使用BooksCorpus和英文维基百科作为训练数据
+2. 采用MLM和NSP两个预训练任务
+3. 学习通用的语言表示
+
+BERT在多个NLP任务上取得了突破性成果，包括问答系统、命名实体识别、文本分类等。
+
+BERT有多种版本：
+- BERT-base：12层Transformer，768维隐藏层，12个注意力头
+- BERT-large：24层Transformer，1024维隐藏层，16个注意力头
+
+BERT的出现标志着NLP进入了预训练模型时代。
